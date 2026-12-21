@@ -12,7 +12,7 @@ From a full clone of the fork, run these commands once. The second command creat
 
 ```bash
 git fetch origin
-git switch --no-track -c cs144-local origin/lab0
+git switch --no-track -c cs144-local origin/my-work
 ```
 
 Finish and commit your current lab before running **only the next row's command**. Each commit below is the starter version merged by the original author, including the fixes available at that point. Lab 0 already includes the documentation fixes. Avoid merging `master` (solutions) or `starter-2020` (all labs at once).
